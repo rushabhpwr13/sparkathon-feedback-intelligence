@@ -1,0 +1,29 @@
+/* ============================================================
+   Survey Campaigns — feature styles
+   ============================================================ */
+
+.camp-head { padding: 16px 24px 0; display: flex; align-items: center; gap: 12px; }
+.camp-head h1 { font: 600 18px/24px var(--font-sans); letter-spacing: -0.01em; margin: 0; flex: 1; }
+.camp-body { flex: 1; min-height: 0; overflow: auto; padding: 16px 24px 24px; }
+
+.camp-table {
+  background: #fff; border: 1px solid var(--color-border-soft);
+  border-radius: 8px; box-shadow: var(--elev-1); overflow: hidden;
+}
+.camp-row {
+  display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 12px;
+  padding: 13px 18px; border-bottom: 1px solid var(--color-border-soft); align-items: center;
+}
+.camp-row.header {
+  padding: 11px 18px; font: 500 12px/16px var(--font-sans); color: var(--color-fg-secondary);
+}
+.camp-row:last-child { border-bottom: none; }
+.camp-name { font: 500 13px/18px var(--font-sans); color: var(--color-fg-link); }
+.camp-cell { font: 400 13px/18px var(--font-sans); color: var(--color-fg-default); }
+
+.camp-badge {
+  display: inline-flex; padding: 3px 10px; border-radius: 9999px; font: 500 11px/14px var(--font-sans);
+}
+.camp-badge.active { background: var(--lyra-green-50); color: var(--color-fg-success); }
+.camp-badge.scheduled { background: var(--lyra-brand-50); color: var(--lyra-brand-700); }
+.camp-badge.paused { background: var(--lyra-slate-100); color: var(--color-fg-secondary); }

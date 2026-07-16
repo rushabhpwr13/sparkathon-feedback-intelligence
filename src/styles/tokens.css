@@ -1,0 +1,172 @@
+/* ============================================================
+   Lyra Design System (NiCE CXone) — Colors, Type, Spacing
+   Ported from the original prototype's Lyra Foundations tokens.
+   ============================================================ */
+
+:root {
+  /* ---------- Base colors ---------- */
+  --lyra-brand-50:  #e9f1fc;
+  --lyra-brand-100: #cfe0f8;
+  --lyra-brand-200: #a6c6f0;
+  --lyra-brand-300: #72a6e8;
+  --lyra-brand-400: #4896ec;
+  --lyra-brand-500: #3d81e7;
+  --lyra-brand-600: #166cca;
+  --lyra-brand-700: #185ba4;
+  --lyra-brand-800: #164479;
+  --lyra-brand-900: #0c2459;
+  --lyra-brand-950: #11375f;
+
+  --lyra-slate-50:  #fbfcfe;
+  --lyra-slate-100: #f5f7f9;
+  --lyra-slate-200: #eef0f2;
+  --lyra-slate-300: #d2d8db;
+  --lyra-slate-400: #a8b3bb;
+  --lyra-slate-500: #82959e;
+  --lyra-slate-600: #526b7a;
+  --lyra-slate-700: #3f5e69;
+  --lyra-slate-800: #3f4e5d;
+  --lyra-slate-900: #1d2630;
+  --lyra-slate-950: #05131a;
+
+  --lyra-gray-50:  #fafafa;
+  --lyra-gray-100: #f5f5f5;
+  --lyra-gray-200: #ededed;
+  --lyra-gray-300: #e5e5e5;
+  --lyra-gray-400: #cfcfcf;
+  --lyra-gray-500: #a3a3a3;
+  --lyra-gray-600: #737373;
+  --lyra-gray-700: #525252;
+  --lyra-gray-800: #2e2e2e;
+  --lyra-gray-900: #141414;
+
+  --lyra-red-50:  #ffecec;
+  --lyra-red-100: #ffdbdb;
+  --lyra-red-300: #ff9b9b;
+  --lyra-red-500: #d83434;
+  --lyra-red-600: #bf2323;
+  --lyra-red-700: #8a1c1c;
+  --lyra-red-900: #331a1a;
+
+  --lyra-orange-50:  #fff2e2;
+  --lyra-orange-300: #ffc285;
+  --lyra-orange-500: #ec7000;
+  --lyra-orange-600: #c45d00;
+  --lyra-orange-700: #a64f00;
+
+  --lyra-yellow-50:  #fff8d4;
+  --lyra-yellow-500: #f8a10a;
+  --lyra-yellow-700: #8e6800;
+
+  --lyra-green-50:  #e6f7e8;
+  --lyra-green-500: #278a33;
+  --lyra-green-700: #1c5e25;
+
+  --lyra-teal-500: #006889;
+
+  --lyra-purple-300: #b59cd9;
+  --lyra-purple-500: #7856ba;
+  --lyra-purple-700: #4d3a7a;
+
+  --lyra-pink-500: #b53389;
+
+  --lyra-black: #000000;
+  --lyra-white: #ffffff;
+
+  /* ---------- Semantic tokens ---------- */
+  --color-bg-surface-base:             var(--lyra-white);
+  --color-bg-surface-container:        var(--lyra-white);
+  --color-bg-surface-container-subtle: var(--lyra-slate-100);
+  --color-bg-surface-overlay:          var(--lyra-white);
+  --color-bg-surface-canvas:           var(--lyra-slate-50);
+  --color-bg-surface-shell:            var(--lyra-slate-100);
+  --color-bg-surface-backdrop:         rgba(0, 0, 0, 0.40);
+  --color-bg-surface-inverse:          var(--lyra-slate-900);
+
+  --color-bg-primary:        var(--lyra-brand-500);
+  --color-bg-primary-hover:  var(--lyra-brand-600);
+  --color-bg-destructive:    var(--lyra-red-600);
+  --color-bg-secondary:      var(--lyra-slate-200);
+  --color-bg-field:          var(--lyra-white);
+  --color-bg-ai:             #f4eefb;
+  --color-bg-control:        var(--lyra-slate-300);
+  --color-bg-control-subtle: rgba(0, 0, 0, 0.08);
+  --color-bg-disabled:       rgba(0, 0, 0, 0.06);
+  --color-bg-none:           transparent;
+
+  --color-bg-active-strong:   var(--lyra-brand-600);
+  --color-bg-active-moderate: var(--lyra-brand-100);
+  --color-bg-active-subtle:   var(--lyra-brand-50);
+
+  --color-fg-default:          var(--lyra-slate-900);
+  --color-fg-secondary:        rgba(0, 0, 0, 0.64);
+  --color-fg-action:           var(--lyra-brand-600);
+  --color-fg-disabled:         rgba(0, 0, 0, 0.36);
+  --color-fg-link:             var(--lyra-brand-600);
+  --color-fg-on-primary:       var(--lyra-white);
+  --color-fg-on-destructive:   var(--lyra-white);
+  --color-fg-inverse:          var(--lyra-white);
+  --color-fg-inverse-disabled: rgba(255, 255, 255, 0.45);
+  --color-fg-active-strong:    var(--lyra-brand-700);
+  --color-fg-active-subtle:    var(--lyra-white);
+
+  --color-fg-success:     var(--lyra-green-700);
+  --color-fg-warning:     var(--lyra-orange-700);
+  --color-fg-destructive: var(--lyra-red-600);
+  --color-fg-ai:          var(--lyra-purple-700);
+
+  --color-border-soft:          rgba(0, 0, 0, 0.10);
+  --color-border-medium:        rgba(0, 0, 0, 0.16);
+  --color-border-strong:        rgba(0, 0, 0, 0.28);
+  --color-border-disabled:      rgba(0, 0, 0, 0.10);
+  --color-border-none:          transparent;
+  --color-border-active:        var(--lyra-brand-600);
+  --color-border-inverse:       rgba(255, 255, 255, 0.20);
+  --color-border-focus-default: var(--lyra-brand-500);
+  --color-border-focus-inverse: var(--lyra-white);
+
+  /* ---------- Radii ---------- */
+  --radius-xs:    4px;
+  --radius-sm:    6px;
+  --radius-md:    8px;
+  --radius-lg:    12px;
+  --radius-xl:    16px;
+  --radius-round: 9999px;
+
+  /* ---------- Spacing (4px base) ---------- */
+  --space-0:  0;
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  20px;
+  --space-6:  24px;
+  --space-8:  32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* ---------- Elevation ---------- */
+  --elev-1: 0px 1px 2px 0px rgba(16, 24, 40, 0.06);
+  --elev-2: 0px 1px 2px 0px rgba(16, 24, 40, 0.15), 0px 1px 3px 0px rgba(16, 24, 40, 0.30);
+  --elev-3: 0px 4px 6px -2px rgba(16, 24, 40, 0.05), 0px 12px 16px -4px rgba(16, 24, 40, 0.12);
+  --elev-4: 0px 8px 8px -4px rgba(16, 24, 40, 0.04), 0px 20px 24px -4px rgba(16, 24, 40, 0.14);
+  --elev-5: 0px 24px 48px -12px rgba(16, 24, 40, 0.32);
+
+  --focus-ring: 0 0 0 2px var(--color-bg-surface-base), 0 0 0 4px var(--color-border-focus-default);
+
+  /* ---------- Typography ---------- */
+  --font-sans:    "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Inter", sans-serif;
+  --font-mono:    ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, monospace;
+
+  --text-h-xl:    600 24px/28px var(--font-sans);
+  --text-h-lg:    600 20px/24px var(--font-sans);
+  --text-h-md:    500 16px/24px var(--font-sans);
+  --text-h-sm:    500 14px/20px var(--font-sans);
+  --text-h-xs:    500 12px/16px var(--font-sans);
+  --text-body-lg: 400 16px/24px var(--font-sans);
+  --text-body-md: 400 14px/20px var(--font-sans);
+  --text-body-sm: 400 12px/16px var(--font-sans);
+  --text-label:   500 14px/20px var(--font-sans);
+}

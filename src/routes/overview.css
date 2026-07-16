@@ -1,0 +1,58 @@
+/* ============================================================
+   Overview route — feature styles
+   (reuses .dash-head / .dash-body / .dash-card from dashboard.css)
+   ============================================================ */
+
+/* ----- Two-column layout (flow + segment guide side by side) ----- */
+.ov-two-col { display: flex; gap: 16px; align-items: flex-start; margin-top: 16px; flex-wrap: wrap; }
+.ov-two-col > .dash-card { flex: 1 1 360px; min-width: 300px; margin-top: 0; }
+
+/* ----- End-to-end flow ----- */
+.ov-flow { display: flex; flex-direction: column; gap: 10px; }
+.ov-step { display: flex; gap: 14px; align-items: flex-start; }
+.ov-step-num {
+  flex: 0 0 auto; width: 30px; height: 30px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font: 700 13px/1 var(--font-sans); color: #fff; background: var(--lyra-brand-600);
+}
+.ov-step-body {
+  flex: 1; border: 1px solid var(--color-border-soft); border-radius: 8px;
+  padding: 12px 14px; background: #fff;
+}
+.ov-step-title { font: 600 14px/20px var(--font-sans); color: var(--color-fg-default); }
+.ov-step-text { font: 400 12px/18px var(--font-sans); color: var(--color-fg-secondary); margin-top: 3px; }
+.ov-step-where {
+  display: inline-block; margin-top: 8px;
+  font: 500 11px/14px var(--font-mono, var(--font-sans)); color: var(--lyra-purple-700);
+  background: rgba(120, 86, 186, 0.08); border-radius: 6px; padding: 3px 8px;
+}
+
+/* ----- Segment (respondent / non-respondent) guide ----- */
+.ov-guide { display: flex; flex-direction: column; gap: 10px; }
+.ov-guide-item {
+  border: 1px solid var(--color-border-soft); border-left: 3px solid var(--lyra-purple-700);
+  border-radius: 8px; padding: 11px 14px; background: #fff;
+}
+.ov-guide-tag {
+  display: inline-block; font: 600 12px/16px var(--font-sans); color: var(--lyra-purple-700);
+  background: rgba(120, 86, 186, 0.08); border-radius: 6px; padding: 2px 9px; margin-bottom: 6px;
+}
+.ov-guide-text { font: 400 12px/18px var(--font-sans); color: var(--color-fg-secondary); }
+
+/* ----- Architecture ----- */
+.ov-arch { display: flex; flex-direction: column; align-items: stretch; gap: 0; }
+.ov-layer-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.ov-layer {
+  border: 1px solid var(--color-border-soft); border-radius: 8px;
+  padding: 12px 14px; background: var(--lyra-slate-100);
+}
+.ov-layer-name { font: 600 13px/18px var(--font-sans); color: var(--color-fg-default); }
+.ov-layer-tech {
+  font: 500 11px/14px var(--font-sans); color: var(--lyra-brand-700);
+  background: var(--lyra-brand-50); border-radius: 6px; padding: 2px 8px;
+}
+.ov-layer-detail { font: 400 12px/18px var(--font-sans); color: var(--color-fg-secondary); margin-top: 4px; }
+.ov-layer-arrow {
+  text-align: center; font: 600 15px/1 var(--font-sans);
+  color: var(--color-fg-secondary); margin: 6px 0;
+}
