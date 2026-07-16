@@ -34,7 +34,7 @@ const FLOW = [
   {
     step: '6',
     title: 'Analyze & predict',
-    body: 'The Dashboard reads /csat/response-rate for response rate and CSAT per campaign, and /insights to predict CSAT and surface recommended actions — split into respondents (checked against real ratings) and non-respondents (hidden risk).',
+    body: 'Topic AI automatically groups interactions into topics, and the Dashboard predicts CSAT and surfaces recommended actions per topic. It reads /csat/response-rate for response rate and CSAT per campaign, and /insights for the predictions — split into respondents (checked against real ratings) and non-respondents (hidden risk).',
     where: 'GET /csat/response-rate · GET /insights',
   },
 ];
@@ -95,8 +95,10 @@ export default function OverviewPage() {
           <div className="card-sub" style={{ marginBottom: 0 }}>
             This tool simulates realistic contact-center chats, collects post-chat CSAT feedback, and then
             uses that data to <strong>predict satisfaction and recommend actions</strong> — including for the
-            customers who never fill out a survey. It lets us demonstrate the full loop from a raw interaction
-            all the way to actionable CSAT insight, without needing live customer traffic.
+            customers who never fill out a survey. Interactions are automatically grouped into topics by
+            <strong> Topic AI</strong>, and CSAT predictions and recommendations are generated per topic. It
+            lets us demonstrate the full loop from a raw interaction all the way to actionable CSAT insight,
+            without needing live customer traffic.
           </div>
         </div>
 
