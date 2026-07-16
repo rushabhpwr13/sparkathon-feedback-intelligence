@@ -91,7 +91,7 @@ export default function OverviewPage() {
 
       <div className="dash-body">
         <div className="dash-card">
-          <div className="card-title">Feedback Intelligence — what this does</div>
+          <div className="card-title">FeedbackPulse</div>
           <div className="card-sub" style={{ marginBottom: 0 }}>
             This tool simulates realistic contact-center chats, collects post-chat CSAT feedback, and then
             uses that data to <strong>predict satisfaction and recommend actions</strong> — including for the
